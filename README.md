@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071633,45:1450B4,100:D81B60&height=230&section=header&text=Md%20Mumitul%20Islam%20Mumit&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Owner-Operator%20%C2%B7%20Product%20Builder%20%C2%B7%20Domain%20Strategist%20%C2%B7%20Author&descAlignY=62&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071633,45:1450B4,100:0EA5E9&height=230&section=header&text=ZEXIBO&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Owner-Operator%20%C2%B7%20Product%20Builder%20%C2%B7%20Domain%20Strategist%20%C2%B7%20Author&descAlignY=62&descSize=17" width="100%" />
 </div>
 
 <p align="center">
@@ -37,7 +37,7 @@
 | :--- | :--- | :--- |
 | **ZEXIBO** | Free AI resume builder. Free Forever, no sign-up needed to start | [zexibo.com](https://www.zexibo.com) |
 | **ZEX Call** | Free SIP softphone app. Anyone can use it with a SIP account from their own VoIP provider or PBX | [sip.zexibo.com](https://www.sip.zexibo.com) · [Uptodown](https://zex-call.en.uptodown.com/android) |
-| **ili.bd** | 100% free Japanese learning with lessons, vocabulary, kanji, grammar, exams and AI tutor | [ili.bd](https://www.ili.bd) |
+| **ili.bd** | 100% free Japanese learning with lessons, vocabulary, kanji, grammar, exams and AI tutor | [ili.bd](https://www.ili.bd) · [Uptodown](https://ili-learn-japanese.en.uptodown.com/android) · [Amazon](https://www.amazon.com/dp/B0HXFPSZM2) · [TestMyBuild](https://testmybuild.app/apps/ili-learn-japanese) |
 | **U3K Tech** | DNS tools, domain research, technical guides and a free domain book | [u3k.uk](https://u3k.uk) |
 | **Rannaghor** | Bangladesh food platform for recipes, bazar lists, mess and catering | [rannaghor.bond](https://www.rannaghor.bond) |
 | **Muizza** | Personal domain brand and technology blog under Universal One Domain | [muizza.de](https://muizza.de) |
