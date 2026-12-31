@@ -76,8 +76,8 @@
 ## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iloxai&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iloxai&layout=compact&theme=transparent&hide_border=true" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=iloxai&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=iloxai&layout=compact&theme=transparent&hide_border=true" height="170" />
 </div>
 
 <div align="center">
