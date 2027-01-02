@@ -26,7 +26,7 @@
 | :--- | :--- |
 | **Products live** | ZEXIBO, ZEX Call, ili.bd, U3K Tech, Rannaghor, Muizza |
 | **Learning platform** | 125 lessons, 23,073 words, 1,529 kanji, 205 grammar points, free AI tutor |
-| **Domain research** | 177 guides, DNS record checker with 99 types plus ALL, 4,976 domain extensions |
+| **Domain research** | 178 guides, DNS record checker with 99 types plus ALL, 4,976 domain extensions |
 | **Communications** | SIP softphone for Android and web, live on Uptodown |
 | **Publishing** | Author of *The Epic of Domains*, free Bangla and English editions |
 | **Operating principle** | Real users, real systems, honest limits, no invented numbers |
